@@ -4,6 +4,13 @@ export default {
     "./index.html",
     "./src/**/*.{js,ts,jsx,tsx}",
   ],
+  // Ensure utility classes used via @apply are generated
+  safelist: [
+    'border-border',
+    'bg-background',
+    'text-foreground',
+    'antialiased'
+  ],
   theme: {
     container: {
       center: true,
